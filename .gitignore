@@ -2,7 +2,6 @@
 build/
 install/
 log/
-images/
 
 # Colcon metadata
 .colcon/
