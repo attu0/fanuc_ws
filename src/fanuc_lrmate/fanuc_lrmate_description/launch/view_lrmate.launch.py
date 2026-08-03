@@ -22,8 +22,7 @@ from launch_ros.substitutions import FindPackageShare
 def generate_launch_description():
     declared_arguments = [
         DeclareLaunchArgument(
-            "robot_model",
-            default_value="lrmate200id"
+            "robot_model", default_value=["lrmate200id"]
         )
     ]
     robot_model = LaunchConfiguration("robot_model")
