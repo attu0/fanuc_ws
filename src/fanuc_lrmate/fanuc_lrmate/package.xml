@@ -9,6 +9,12 @@
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
+  <exec_depend>fanuc_lrmate_description</exec_depend>
+  <exec_depend>fanuc_lrmate_gazebo</exec_depend>
+  <exec_depend>fanuc_lrmate_bringup</exec_depend>
+  <exec_depend>fanuc_lrmate_moveit_config</exec_depend>
+  <exec_depend>fanuc_lrmate_system_tests</exec_depend>
+
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
 
